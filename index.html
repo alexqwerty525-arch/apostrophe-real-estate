@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d4d3d0">
+  <meta name="description" content="Smart luxury residences by Apostrophe International. Architecture for those who value privacy, independence and total control.">
+  <title>Apostrophe International — The Space of Absolute Serenity</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 34'%3E%3Cpath fill='%23111310' d='M0 0h18l22 22v12H30V26L10 6v28H0V0ZM30 0h10v11H30V0Z'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/italiana-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__header">
+      <div class="loader__brand">
+        <svg class="brand__mark" viewBox="0 0 40 34" aria-hidden="true"><path d="M0 0h18l22 22v12H30V26L10 6v28H0V0ZM30 0h10v11H30V0Z" fill="currentColor"/></svg>
+        <span>Apostrophe international</span>
+      </div>
+      <span class="loader__location">Lisbon · PT</span>
+    </div>
+    <div class="loader__center">
+      <span class="loader__overline">The space of</span>
+      <span class="loader__title">absolute serenity</span>
+    </div>
+    <div class="loader__footer">
+      <span>Preparing your view</span>
+      <span class="loader__percent" id="loader-percent">00</span>
+    </div>
+    <div class="loader__track" aria-hidden="true"><span id="loader-bar"></span></div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="Apostrophe International — home">
+      <svg class="brand__mark" viewBox="0 0 40 34" aria-hidden="true"><path d="M0 0h18l22 22v12H30V26L10 6v28H0V0ZM30 0h10v11H30V0Z" fill="currentColor"/></svg>
+      <span class="brand__name">Apostrophe international</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="#story" data-nav="story">Our story</a>
+      <a class="nav-link" href="#residences" data-nav="residences">Residences</a>
+      <a class="nav-link" href="#insights" data-nav="insights">Insights</a>
+      <a class="nav-link" href="#contact" data-nav="contact">Get in touch</a>
+    </nav>
+    <button class="menu-toggle js-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <span>Menu</span>
+      <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </header>
+
+  <div class="floating-nav" id="floating-nav">
+    <a class="floating-nav__brand" href="#top" aria-label="Apostrophe — back to top">
+      <svg class="brand__mark" viewBox="0 0 40 34" aria-hidden="true"><path d="M0 0h18l22 22v12H30V26L10 6v28H0V0ZM30 0h10v11H30V0Z" fill="currentColor"/></svg>
+      <span>Apostrophe</span>
+    </a>
+    <nav class="floating-nav__links" aria-label="Section navigation">
+      <a class="nav-link" href="#story" data-nav="story">Our story</a>
+      <a class="nav-link" href="#residences" data-nav="residences">Residences</a>
+      <a class="nav-link" href="#insights" data-nav="insights">Insights</a>
+    </nav>
+    <div class="floating-nav__actions">
+      <button class="floating-nav__menu js-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span>Menu</span>
+        <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <a class="floating-nav__cta" href="#contact">
+        Enquire
+        <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" inert>
+    <div class="mobile-menu__top">
+      <a class="brand brand--light" href="#top" aria-label="Apostrophe International — home">
+        <svg class="brand__mark" viewBox="0 0 40 34" aria-hidden="true"><path d="M0 0h18l22 22v12H30V26L10 6v28H0V0ZM30 0h10v11H30V0Z" fill="currentColor"/></svg>
+        <span class="brand__name">Apostrophe international</span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Close menu">
+        <span>Close</span>
+        <span class="menu-close__icon" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="mobile-menu__body">
+      <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+        <a href="#story"><span class="mobile-menu__num">01</span><span class="mobile-menu__label">Our story</span></a>
+        <a href="#residences"><span class="mobile-menu__num">02</span><span class="mobile-menu__label">Residences</span></a>
+        <a href="#insights"><span class="mobile-menu__num">03</span><span class="mobile-menu__label">Insights</span></a>
+        <a href="#contact"><span class="mobile-menu__num">04</span><span class="mobile-menu__label">Get in touch</span></a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <div>
+          <span class="micro-label">Enquiries</span>
+          <a href="mailto:hello@apostrophe.international">hello@apostrophe.international</a>
+        </div>
+        <div>
+          <span class="micro-label">By appointment</span>
+          <p>Lisbon · Porto · Comporta</p>
+        </div>
+      </div>
+    </div>
+    <span class="mobile-menu__watermark" aria-hidden="true">A</span>
+  </div>
+
+  <main id="main">
+
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <div class="hero__media-clip">
+          <img src="assets/img/hero.jpg" alt="Pale concrete architecture with a cantilevered roofline against a soft grey sky" fetchpriority="high" width="600" height="900">
+        </div>
+      </div>
+
+      <div class="hero__panel">
+        <div class="hero__ambient" aria-hidden="true">
+          <span class="hero__orb hero__orb--one"></span>
+          <span class="hero__orb hero__orb--two"></span>
+          <span class="hero__orb hero__orb--three"></span>
+        </div>
+
+        <div class="hero__content">
+          <div class="hero__main">
+            <h1 class="hero__title" id="hero-title">
+              <span class="line"><span>The Space of</span></span>
+              <span class="line"><span>Absolute</span></span>
+              <span class="line"><span>Serenity.</span></span>
+            </h1>
+            <p class="hero__description">Smart luxury residences by Apostrophe International. Designed for those who value privacy, independence, and total control.</p>
+            <div class="hero__actions">
+              <a class="pill-button" href="#residences" data-magnetic>
+                <span>Explore Available Units</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__cards" aria-label="Featured residences">
+            <a class="preview-card" href="#residences" data-residence="helix" aria-haspopup="dialog">
+              <div class="preview-card__media">
+                <img src="assets/img/residence-helix.jpg" alt="Modern dark timber and glass residence beneath a mature tree" width="1400" height="933">
+                <span class="preview-card__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 14 14"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                </span>
+              </div>
+              <p class="preview-card__text"><span>The Helix Residence</span><span class="preview-card__desc">Hillside privacy &amp; organic architecture.</span></p>
+            </a>
+
+            <a class="preview-card" href="#residences" data-residence="blocks" aria-haspopup="dialog">
+              <div class="preview-card__media">
+                <img src="assets/img/residence-blocks.jpg" alt="Sharp white geometric building facade against the sky" width="1400" height="933">
+                <span class="preview-card__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 14 14"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                </span>
+              </div>
+              <p class="preview-card__text"><span>Minimalist Blocks</span><span class="preview-card__desc">Pure geometry above the city line.</span></p>
+            </a>
+
+            <a class="preview-card" href="#residences" data-residence="eco" aria-haspopup="dialog">
+              <div class="preview-card__media">
+                <img src="assets/img/residence-eco.jpg" alt="Warm timber residence with stacked windows under a clear evening sky" width="1600" height="2400">
+                <span class="preview-card__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 14 14"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                </span>
+              </div>
+              <p class="preview-card__text"><span>Eco-Luxury Penthouses</span><span class="preview-card__desc">Natural wood textures &amp; smart comfort.</span></p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__item">Apostrophe International</span><span class="marquee__mark"></span>
+          <span class="marquee__item">The space of absolute serenity</span><span class="marquee__mark"></span>
+          <span class="marquee__item">Privacy by design</span><span class="marquee__mark"></span>
+          <span class="marquee__item">Lisbon · Porto · Comporta</span><span class="marquee__mark"></span>
+          <span class="marquee__item">Est. 2014</span><span class="marquee__mark"></span>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">Apostrophe International</span><span class="marquee__mark"></span>
+          <span class="marquee__item">The space of absolute serenity</span><span class="marquee__mark"></span>
+          <span class="marquee__item">Privacy by design</span><span class="marquee__mark"></span>
+          <span class="marquee__item">Lisbon · Porto · Comporta</span><span class="marquee__mark"></span>
+          <span class="marquee__item">Est. 2014</span><span class="marquee__mark"></span>
+        </div>
+      </div>
+    </div>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <header class="section-top" data-reveal>
+          <p class="section-label"><span>01</span> Our story</p>
+          <p class="section-note">Est. 2014 — Lisbon, Portugal</p>
+        </header>
+
+        <div class="story__intro">
+          <h2 class="display display--story split-lines" id="story-title">
+            <span class="line"><span>Space is the</span></span>
+            <span class="line"><span>ultimate luxury.</span></span>
+          </h2>
+          <div class="story__lead" data-reveal style="--delay: .12s">
+            <p>We believe a home should do more than impress. It should restore you.</p>
+            <span class="story__lead-rule" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="story__grid">
+          <figure class="story__figure" data-reveal="image">
+            <div class="image-reveal story__image">
+              <img class="parallax" data-speed=".55" src="assets/img/story.jpg" alt="Sunlit minimalist living room with pale timber, linen and soft stone" loading="lazy" width="1400" height="933">
+            </div>
+            <div class="story__badge" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <defs>
+                  <path id="badge-path" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/>
+                </defs>
+                <text><textPath href="#badge-path" startOffset="0%">APOSTROPHE · PRIVATE RESIDENCES · APOSTROPHE · PRIVATE RESIDENCES · </textPath></text>
+              </svg>
+              <svg class="story__badge-mark" viewBox="0 0 40 34"><path d="M0 0h18l22 22v12H30V26L10 6v28H0V0ZM30 0h10v11H30V0Z" fill="currentColor"/></svg>
+            </div>
+            <figcaption class="story__caption"><span>Amália House</span><span>Estoril · 2025</span></figcaption>
+          </figure>
+
+          <div class="story__body">
+            <p class="story__manifest" data-reveal>Every Apostrophe residence begins with a simple question: what can be removed?</p>
+            <p class="story__copy" data-reveal style="--delay: .08s">The result is architecture with room to breathe. Private, tactile, and quietly intelligent. Each space is shaped around the rituals of the people who live there — never the other way around.</p>
+
+            <ul class="principles" role="list">
+              <li class="principle" data-reveal style="--delay: .02s">
+                <span class="principle__num">01</span>
+                <div>
+                  <h3>Seclusion</h3>
+                  <p>Orientation, landscaping and layered thresholds make privacy feel effortless.</p>
+                </div>
+              </li>
+              <li class="principle" data-reveal style="--delay: .08s">
+                <span class="principle__num">02</span>
+                <div>
+                  <h3>Substance</h3>
+                  <p>Honest materials that age beautifully: stone, oak, lime and natural light.</p>
+                </div>
+              </li>
+              <li class="principle" data-reveal style="--delay: .14s">
+                <span class="principle__num">03</span>
+                <div>
+                  <h3>Intelligence</h3>
+                  <p>Invisible systems anticipate comfort, security and energy — without asking.</p>
+                </div>
+              </li>
+            </ul>
+
+            <a class="text-link" href="#contact" data-reveal style="--delay: .18s">
+              <span>Speak with our team</span>
+              <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="stats" data-reveal>
+          <div class="stat">
+            <span class="stat__value"><span class="count" data-count="18" data-pad="2">18</span></span>
+            <span class="stat__label">Private residences</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><span class="count" data-count="4" data-pad="2">04</span></span>
+            <span class="stat__label">Global addresses</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><span class="count" data-count="12" data-pad="2">12</span></span>
+            <span class="stat__label">Years of quiet design</span>
+          </div>
+          <p class="stats__note">A limited collection of private homes — never repeated, never mass-produced.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="residences" id="residences" aria-labelledby="residences-title">
+      <div class="container">
+        <header class="section-top section-top--light" data-reveal>
+          <p class="section-label"><span>02</span> Residences</p>
+          <p class="section-note">Private collection — 2026</p>
+        </header>
+
+        <div class="residences__intro">
+          <h2 class="display display--residences split-lines" id="residences-title">
+            <span class="line"><span>Three addresses.</span></span>
+            <span class="line"><span>One state of mind.</span></span>
+          </h2>
+          <p class="residences__lead" data-reveal>Each residence is a singular response to its landscape. A place to withdraw, reset and feel entirely at home.</p>
+        </div>
+
+        <div class="residences__grid">
+          <a class="residence" href="#contact" data-residence="helix" aria-haspopup="dialog" data-reveal style="--delay: 0s">
+            <div class="residence__media">
+              <div class="image-reveal">
+                <img class="parallax" data-speed=".38" src="assets/img/residence-helix.jpg" alt="The Helix Residence — a dark timber home set among mature trees" loading="lazy" width="1400" height="933">
+              </div>
+              <span class="residence__index">01</span>
+              <span class="residence__view">View residence <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+            </div>
+            <div class="residence__info">
+              <div class="residence__heading">
+                <h3>The Helix Residence</h3>
+                <span class="residence__price">From €4.8M</span>
+              </div>
+              <p class="residence__desc">Hillside privacy &amp; organic architecture.</p>
+              <div class="residence__meta"><span>Estoril, Lisbon</span><span>5 bed · 620 m²</span></div>
+            </div>
+          </a>
+
+          <a class="residence" href="#contact" data-residence="blocks" aria-haspopup="dialog" data-reveal style="--delay: .1s">
+            <div class="residence__media">
+              <div class="image-reveal">
+                <img class="parallax" data-speed=".38" src="assets/img/residence-blocks.jpg" alt="Minimalist Blocks — a white angular building against a blue sky" loading="lazy" width="1400" height="933">
+              </div>
+              <span class="residence__index">02</span>
+              <span class="residence__view">View residence <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+            </div>
+            <div class="residence__info">
+              <div class="residence__heading">
+                <h3>Minimalist Blocks</h3>
+                <span class="residence__price">From €3.2M</span>
+              </div>
+              <p class="residence__desc">Pure geometry above the city line.</p>
+              <div class="residence__meta"><span>Porto, Portugal</span><span>4 bed · 480 m²</span></div>
+            </div>
+          </a>
+
+          <a class="residence" href="#contact" data-residence="eco" aria-haspopup="dialog" data-reveal style="--delay: .2s">
+            <div class="residence__media">
+              <div class="image-reveal">
+                <img class="parallax" data-speed=".38" src="assets/img/residence-eco.jpg" alt="Eco-Luxury Penthouses — a timber-clad residence glowing in evening light" loading="lazy" width="1600" height="2400">
+              </div>
+              <span class="residence__index">03</span>
+              <span class="residence__view">View residence <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+            </div>
+            <div class="residence__info">
+              <div class="residence__heading">
+                <h3>Eco-Luxury Penthouses</h3>
+                <span class="residence__price">From €5.6M</span>
+              </div>
+              <p class="residence__desc">Natural wood textures &amp; smart comfort.</p>
+              <div class="residence__meta"><span>Comporta, Portugal</span><span>4 bed · 540 m²</span></div>
+            </div>
+          </a>
+        </div>
+
+        <div class="residences__foot" data-reveal>
+          <p>Every home is delivered complete, considered, and ready to be lived in.</p>
+          <a class="text-link text-link--light" href="#contact">
+            <span>Request the private collection</span>
+            <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M3 3h8v8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="insights" id="insights" aria-labelledby="insights-title">
+      <div class="container">
+        <header class="section-top" data-reveal>
+          <p class="section-label"><span>03</span> Insights</p>
+          <p class="section-note">Notes from the studio</p>
+        </header>
+
+        <div class="insights__intro">
+          <h2 class="display display--insights split-lines" id="insights-title">
+            <span class="line"><span>Notes on living,</span></span>
+            <span class="line"><span>quietly.</span></span>
+          </h2>
+          <p class="insights__lead" data-reveal>Ideas on materials, rituals and the small decisions that make a home feel inevitable.</p>
+        </div>
+
+        <ul class="insights__list" role="list">
+          <li class="insight" data-preview="assets/img/insight-doing-less.jpg" data-preview-label="The art of doing less" data-reveal>
+            <button class="insight__toggle" type="button" aria-expanded="false" aria-controls="insight-panel-1">
+              <span class="insight__index">01</span>
+              <span class="insight__title">The art of doing less</span>
+              <span class="insight__meta"><span>Design</span><span>5 min read</span></span>
+              <span class="insight__icon" aria-hidden="true"></span>
+            </button>
+            <div class="insight__panel" id="insight-panel-1" inert>
+              <div class="insight__panel-inner">
+                <p>We speak with architect Inês Duarte about restraint as a spatial discipline — and why the most considered rooms always leave a little room for silence.</p>
+                <figure class="insight__thumb">
+                  <img src="assets/img/insight-doing-less.jpg" alt="Calm living room with natural materials and diffused daylight" loading="lazy" width="1000" height="667">
+                </figure>
+              </div>
+            </div>
+          </li>
+          <li class="insight" data-preview="assets/img/insight-window.jpg" data-preview-label="A case for the window seat" data-reveal style="--delay: .05s">
+            <button class="insight__toggle" type="button" aria-expanded="false" aria-controls="insight-panel-2">
+              <span class="insight__index">02</span>
+              <span class="insight__title">A case for the window seat</span>
+              <span class="insight__meta"><span>Living</span><span>4 min read</span></span>
+              <span class="insight__icon" aria-hidden="true"></span>
+            </button>
+            <div class="insight__panel" id="insight-panel-2" inert>
+              <div class="insight__panel-inner">
+                <p>The rituals that turn square metres into a place of belonging — a short study of light, pause and the art of doing nothing at all.</p>
+                <figure class="insight__thumb">
+                  <img src="assets/img/insight-window.jpg" alt="Warm interior with a wide window and a quiet reading corner" loading="lazy" width="1000" height="667">
+                </figure>
+              </div>
+            </div>
+          </li>
+          <li class="insight" data-preview="assets/img/insight-tech.jpg" data-preview-label="When a home learns your rhythm" data-reveal style="--delay: .1s">
+            <button class="insight__toggle" type="button" aria-expanded="false" aria-controls="insight-panel-3">
+              <span class="insight__index">03</span>
+              <span class="insight__title">When a home learns your rhythm</span>
+              <span class="insight__meta"><span>Intelligence</span><span>6 min read</span></span>
+              <span class="insight__icon" aria-hidden="true"></span>
+            </button>
+            <div class="insight__panel" id="insight-panel-3" inert>
+              <div class="insight__panel-inner">
+                <p>Technology should be felt, not seen. A quiet approach to intelligent living — from adaptive light to climate and security that respond before you ask.</p>
+                <figure class="insight__thumb">
+                  <img src="assets/img/insight-tech.jpg" alt="Modern open-plan interior with integrated technology" loading="lazy" width="1000" height="667">
+                </figure>
+              </div>
+            </div>
+          </li>
+          <li class="insight" data-preview="assets/img/insight-materials.jpg" data-preview-label="Stone, light and the passing of time" data-reveal style="--delay: .15s">
+            <button class="insight__toggle" type="button" aria-expanded="false" aria-controls="insight-panel-4">
+              <span class="insight__index">04</span>
+              <span class="insight__title">Stone, light and the passing of time</span>
+              <span class="insight__meta"><span>Materials</span><span>3 min read</span></span>
+              <span class="insight__icon" aria-hidden="true"></span>
+            </button>
+            <div class="insight__panel" id="insight-panel-4" inert>
+              <div class="insight__panel-inner">
+                <p>Why we choose surfaces that improve with age — and how a patina of use becomes the most personal layer of a home.</p>
+                <figure class="insight__thumb">
+                  <img src="assets/img/insight-materials.jpg" alt="Detail of textured stone and warm timber in a refined interior" loading="lazy" width="1000" height="667">
+                </figure>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="insight-preview" id="insight-preview" aria-hidden="true">
+        <img alt="" width="740" height="980">
+        <div class="insight-preview__caption"><span></span><span>Read note</span></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__ambient" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-top section-top--light" data-reveal>
+          <p class="section-label"><span>04</span> Enquiries</p>
+          <p class="section-note">By appointment only</p>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__main">
+            <h2 class="display display--contact split-lines" id="contact-title">
+              <span class="line"><span>Begin with a</span></span>
+              <span class="line"><span>private</span></span>
+              <span class="line"><span>conversation.</span></span>
+            </h2>
+            <p class="contact__copy" data-reveal>Private viewings are arranged in Lisbon, Porto and Comporta. Tell us what quiet looks like to you — we will take it from there.</p>
+
+            <a class="contact__email" href="mailto:hello@apostrophe.international" data-reveal>
+              <span>hello@apostrophe.international</span>
+              <span class="contact__email-arrow" aria-hidden="true">
+                <svg viewBox="0 0 18 18"><path d="M4 14 14 4M4 4h10v10" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+              </span>
+            </a>
+
+            <div class="contact__details" data-reveal>
+              <div>
+                <span class="micro-label">Call</span>
+                <a href="tel:+351210000000">+351 210 000 000</a>
+              </div>
+              <div>
+                <span class="micro-label">Studio</span>
+                <p>Rua das Flores 42<br>1200–194 Lisbon</p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="contact__figure" data-reveal="image">
+            <div class="image-reveal contact__image">
+              <img class="parallax" data-speed=".45" src="assets/img/contact.jpg" alt="The Meridian House — a modern villa with a reflecting pool at dusk" loading="lazy" width="1400" height="933">
+            </div>
+            <figcaption class="contact__caption"><span>The Meridian House</span><span>Comporta, Portugal</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__top">
+            <a class="brand brand--light footer__brand" href="#top" aria-label="Apostrophe International — home">
+              <svg class="brand__mark" viewBox="0 0 40 34" aria-hidden="true"><path d="M0 0h18l22 22v12H30V26L10 6v28H0V0ZM30 0h10v11H30V0Z" fill="currentColor"/></svg>
+              <span class="brand__name">Apostrophe international</span>
+            </a>
+            <nav class="footer__nav" aria-label="Footer navigation">
+              <a href="#story">Our story</a>
+              <a href="#residences">Residences</a>
+              <a href="#insights">Insights</a>
+              <a href="#contact">Get in touch</a>
+            </nav>
+            <a class="footer__back" href="#top">
+              <span>Back to top</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+            </a>
+          </div>
+
+          <div class="footer__bottom">
+            <p>© <span id="year">2026</span> Apostrophe International</p>
+            <p>Designed for the quiet.</p>
+            <p>Lisbon · Portugal</p>
+          </div>
+
+          <div class="footer__wordmark" aria-hidden="true">Apostrophe</div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <dialog class="residence-dialog" id="residence-dialog" aria-labelledby="dialog-title">
+    <div class="dialog__shell">
+      <button class="dialog__close" type="button" aria-label="Close residence details">
+        <span></span><span></span>
+      </button>
+      <div class="dialog__media">
+        <img id="dialog-image" src="assets/img/residence-helix.jpg" alt="" width="1400" height="933">
+        <span class="dialog__count" aria-hidden="true">AP / <span id="dialog-index">01</span></span>
+      </div>
+      <div class="dialog__body">
+        <p class="eyebrow" id="dialog-kicker">Private residence</p>
+        <h2 id="dialog-title">The Helix Residence</h2>
+        <p class="dialog__location" id="dialog-location">Estoril, Lisbon</p>
+        <p class="dialog__description" id="dialog-description">A sculptural hillside home arranged around a central garden, with sea views from every room.</p>
+
+        <dl class="dialog__specs">
+          <div><dt>Interior</dt><dd id="dialog-area">620 m²</dd></div>
+          <div><dt>Bedrooms</dt><dd id="dialog-beds">5</dd></div>
+          <div><dt>Outlook</dt><dd id="dialog-outlook">Sea &amp; garden</dd></div>
+          <div><dt>Completion</dt><dd id="dialog-completion">2026</dd></div>
+        </dl>
+
+        <div class="dialog__foot">
+          <div class="dialog__price">
+            <span class="micro-label">Guide price</span>
+            <strong id="dialog-price">€4.8M</strong>
+          </div>
+          <a class="pill-button pill-button--solid" href="mailto:hello@apostrophe.international?subject=Private%20viewing%20request">
+            <span>Request a private viewing</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
