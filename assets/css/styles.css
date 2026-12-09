@@ -2247,6 +2247,55 @@ html.js .split-lines.is-visible .line:nth-child(4) > span { transition-delay: 0.
   text-transform: uppercase;
 }
 
+.footer__motion {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: rgba(245, 242, 235, 0.62);
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer__motion:hover {
+  color: var(--white);
+}
+
+.footer__motion:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 4px;
+}
+
+.footer__motion-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  transition: opacity 0.3s ease;
+}
+
+.footer__motion-off {
+  display: none;
+}
+
+html.motion-off .footer__motion-on {
+  display: none;
+}
+
+html.motion-off .footer__motion-off {
+  display: inline;
+}
+
+html.motion-off .footer__motion-dot {
+  opacity: 0.35;
+}
+
 .footer__wordmark {
   margin: 50px 0 -0.09em;
   color: transparent;
@@ -3580,72 +3629,69 @@ html.js .split-lines.is-visible .line:nth-child(4) > span { transition-delay: 0.
 }
 
 /* =========================================================
-   Reduced motion
+   Motion preference
    ========================================================= */
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+html.motion-off {
+  scroll-behavior: auto;
+}
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    transition-delay: 0ms !important;
-    scroll-behavior: auto !important;
-  }
+html.motion-off *,
+html.motion-off *::before,
+html.motion-off *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  transition-delay: 0ms !important;
+  scroll-behavior: auto !important;
+}
 
-  html.js .site-header,
-  html.js .hero__title .line > span,
-  html.js .hero__description,
-  html.js .hero__actions,
-  html.js .preview-card,
-  html.js [data-reveal]:not([data-reveal="image"]),
-  html.js .split-lines .line > span {
-    opacity: 1 !important;
-    transform: none !important;
-    clip-path: none !important;
-  }
+html.motion-off.js .site-header,
+html.motion-off.js .hero__title .line > span,
+html.motion-off.js .hero__description,
+html.motion-off.js .hero__actions,
+html.motion-off.js .preview-card,
+html.motion-off.js [data-reveal]:not([data-reveal="image"]),
+html.motion-off.js .split-lines .line > span {
+  opacity: 1 !important;
+  transform: none !important;
+  clip-path: none !important;
+}
 
-  html.js .hero__media-clip,
-  html.js [data-reveal="image"] .image-reveal {
-    clip-path: none !important;
-  }
+html.motion-off.js .hero__media-clip,
+html.motion-off.js [data-reveal="image"] .image-reveal {
+  clip-path: none !important;
+}
 
-  html.js .hero__media img,
-  .image-reveal .parallax {
-    transform: none !important;
-  }
+html.motion-off.js .hero__media img,
+html.motion-off .image-reveal .parallax {
+  transform: none !important;
+}
 
-  .hero__orb,
-  html.js body.is-loaded .hero__media img,
-  .residence-dialog[open] .dialog__media img,
-  .residence-dialog[open] .dialog__body > * {
-    animation: none !important;
-  }
+html.motion-off .hero__orb,
+html.motion-off.js body.is-loaded .hero__media img,
+html.motion-off .residence-dialog[open] .dialog__media img,
+html.motion-off .residence-dialog[open] .dialog__body > * {
+  animation: none !important;
+}
 
-  .insight__panel-inner > p,
-  .insight__panel-inner > .insight__thumb {
-    opacity: 1;
-    transform: none;
-  }
+html.motion-off .insight__panel-inner > p,
+html.motion-off .insight__panel-inner > .insight__thumb {
+  transform: none;
+}
 
-  .marquee__track,
-  .story__badge > svg:first-child {
-    animation: none !important;
-  }
+html.motion-off .marquee__track,
+html.motion-off .story__badge > svg:first-child {
+  animation: none !important;
+}
 
-  .residence__view,
-  .preview-card__arrow {
-    opacity: 1;
-    transform: none;
-  }
+html.motion-off .residence__view,
+html.motion-off .preview-card__arrow {
+  opacity: 1;
+  transform: none;
+}
 
-  .loader {
-    display: none !important;
-  }
+html.motion-off .loader {
+  display: none !important;
 }
 

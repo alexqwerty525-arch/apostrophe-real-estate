@@ -3,8 +3,43 @@
 
   const html = document.documentElement;
   const body = document.body;
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const motionStorageKey = "apostrophe-motion";
+  const storedMotion = (() => {
+    try {
+      return window.localStorage.getItem(motionStorageKey);
+    } catch (error) {
+      return null;
+    }
+  })();
+  let motionEnabled = storedMotion !== "off";
+  let reducedMotion = !motionEnabled;
+
+  const motionToggle = document.getElementById("motion-toggle");
+
+  const syncMotionToggle = () => {
+    if (!motionToggle) return;
+    motionToggle.setAttribute("aria-pressed", String(motionEnabled));
+  };
+
+  const setMotion = (enabled, persist = true) => {
+    motionEnabled = enabled;
+    reducedMotion = !enabled;
+    html.classList.toggle("motion-off", !enabled);
+    syncMotionToggle();
+
+    if (!persist) return;
+
+    try {
+      window.localStorage.setItem(motionStorageKey, enabled ? "on" : "off");
+    } catch (error) {}
+  };
+
+  setMotion(motionEnabled, false);
+
+  if (motionToggle) {
+    motionToggle.addEventListener("click", () => setMotion(!motionEnabled));
+  }
 
   /* -------------------------------------------------------
      Intro loader

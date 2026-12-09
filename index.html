@@ -10,7 +10,14 @@
   <link rel="preload" href="assets/fonts/italiana-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (localStorage.getItem('apostrophe-motion') === 'off') {
+        document.documentElement.classList.add('motion-off');
+      }
+    } catch (error) {}
+  </script>
 </head>
 <body>
 
@@ -516,6 +523,13 @@
             <p>© <span id="year">2026</span> Apostrophe International</p>
             <p>Designed for the quiet.</p>
             <p>Lisbon · Portugal</p>
+            <button class="footer__motion" id="motion-toggle" type="button" aria-pressed="true">
+              <span class="footer__motion-dot" aria-hidden="true"></span>
+              <span class="footer__motion-text">
+                <span class="footer__motion-on">Motion: on</span>
+                <span class="footer__motion-off">Motion: off</span>
+              </span>
+            </button>
           </div>
 
           <div class="footer__wordmark" aria-hidden="true">Apostrophe</div>
